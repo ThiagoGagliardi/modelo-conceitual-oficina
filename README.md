@@ -1,49 +1,29 @@
-# Modelo Conceitual - Oficina Mecânica
+# Modelo Conceitual — Oficina Mecânica
 
-Este projeto apresenta um modelo conceitual de um sistema de controle e gerenciamento de ordens de serviço (OS) em uma oficina mecânica. Ele foi desenvolvido como parte de um desafio prático de modelagem de dados.
+Modelo conceitual de um sistema de controle e gerenciamento de ordens de serviço (OS) de uma oficina mecânica, feito como desafio prático de modelagem de dados.
 
-## 📌 Objetivo
+## Objetivo
 
-Criar o esquema conceitual de um sistema de oficina com base na seguinte narrativa:
+Criar o esquema conceitual do sistema a partir desta narrativa: clientes levam veículos à oficina para consertos ou revisões; cada veículo é designado a uma equipe de mecânicos, que identifica os serviços, preenche uma OS com data de entrega, valores de serviços (tabela de mão de obra) e peças; o cliente autoriza a execução; a mesma equipe avalia e executa os serviços.
 
-> Clientes levam veículos à oficina mecânica para consertos ou revisões.  
-> Cada veículo é designado a uma equipe de mecânicos que identifica os serviços a serem executados e preenche uma OS com data de entrega.  
-> A OS contempla os valores de serviços (com base em uma tabela de mão de obra) e de peças utilizadas.  
-> O cliente autoriza a execução dos serviços.  
-> A mesma equipe avalia e executa os serviços.
+## Entidades e relacionamentos
 
----
+- **Cliente**: nome, telefone, endereço
+- **Veículo**: pertence a um cliente
+- **Ordem de Serviço**: número, data de emissão, valor total, status, data prevista
+- **Mecânico**: código, nome, endereço, especialidade
+- **Serviços Executados**: associados a uma OS
+- **Peças**: código, valor — associadas às OS pelo relacionamento `Contém`
 
-## 🧩 Entidades e Relacionamentos
+## Arquivos
 
-- **Cliente**: nome, telefone, endereço  
-- **Veículo**: pertence a um cliente  
-- **Ordem de Serviço**: número, data de emissão, valor total, status, data prevista  
-- **Mecânico**: código, nome, endereço, especialidade  
-- **Serviços Executados**: associados a uma OS  
-- **Peças**: código, valor — associadas às OS via relacionamento `Contém`
+- `modelo-conceitual-oficina.drawio` — diagrama editável (Draw.io)
+- `modelo-conceitual-oficina.drawio.png` — imagem do diagrama para visualização rápida
 
----
+## Como abrir
 
-## 📎 Arquivos incluídos
+Abra o arquivo `.drawio` em [diagrams.net / Draw.io](https://app.diagrams.net/) ou visualize a imagem `.png` diretamente no GitHub.
 
-- `modelo-conceitual-oficina.drawio`: arquivo editável do diagrama
-- `modelo-conceitual-oficina.drawio.png`: imagem do diagrama para visualização rápida
+## Autor
 
----
-
-## 📷 Diagrama
-
-![Modelo Conceitual - Oficina](modelo-conceitual-oficina.drawio.png)
-
----
-
-## ✍️ Observações
-
-Caso algum ponto da narrativa não tenha sido totalmente definido, foi utilizado bom senso para modelar a estrutura mais fiel ao cenário de uma oficina.
-
----
-
-## 👨‍💻 Autor
-
-[Thiago1326](https://github.com/Thiago1326)
+Thiago da Silva Gagliardi — [ThiagoGagliardi](https://github.com/ThiagoGagliardi). Projeto de estudo de modelagem de dados.
